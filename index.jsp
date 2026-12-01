@@ -8,5 +8,6 @@
 <body>
     <h1>Despliegue automático en Tomcat funcionando</h1>
     <p>Hora del servidor: <%= new java.util.Date() %></p>
+    <p>Actualizacion correctamente</p>
 </body>
 </html>
